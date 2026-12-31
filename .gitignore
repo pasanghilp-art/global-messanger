@@ -5,3 +5,4 @@ apps/server/.env
 apps/web/.env
 apps/web/.env.*
 config.bat
+.env*
