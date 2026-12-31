@@ -6,3 +6,4 @@ dist/
 apps/server/.env
 apps/web/.env
 apps/web/.env.*
+.env*
